@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  ISTP-4w5
+  ISTP-5w4
 </p>
 
 ### 🎯 Video Games
